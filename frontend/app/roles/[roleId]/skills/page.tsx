@@ -2,10 +2,10 @@
 
 import React, { useState, useEffect, useMemo } from 'react';
 import { useParams, useRouter } from 'next/navigation';
-import { ROLES, SKILLS, Skill } from '../../../lib/data';
-import { SkillsService, ComparisonService } from '../../../lib/storage';
-import { useAuth } from '../../../context/AuthContext';
-import { Button, Card, Badge } from '../../../components/ui';
+import { ROLES, SKILLS, Skill } from '@/lib/data';
+import { SkillsService, ComparisonService } from '@/lib/storage';
+import { useAuth } from '@/context/AuthContext';
+import { Button, Card, Badge } from '@/components/ui';
 import { motion } from 'framer-motion';
 import { Check, ArrowRight, AlertCircle } from 'lucide-react';
 

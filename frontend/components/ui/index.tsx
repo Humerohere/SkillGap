@@ -108,3 +108,5 @@ export const Badge = ({ className, variant = 'default', children }: { className?
   );
 };
 
+export * from './Modal';
+

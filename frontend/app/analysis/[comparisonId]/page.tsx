@@ -2,12 +2,12 @@
 
 import React, { useState, useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';
-import { ComparisonService, SavedComparison } from '../../../lib/storage';
-import { ROLES, SKILLS, Skill } from '../../../lib/data';
-import { Button, Card, Badge, Modal } from '../../../components/ui';
+import { ComparisonService, SavedComparison } from '@/lib/storage';
+import { ROLES, SKILLS, Skill } from '@/lib/data';
+import { Button, Card, Badge, Modal } from '@/components/ui';
 import { motion } from 'framer-motion';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
-import { CheckCircle, XCircle, ExternalLink, Clock, BarChart2, BookOpen, Share2, Download } from 'lucide-react';
+import { CheckCircle, XCircle, ExternalLink, Clock, BarChart2, BookOpen, Share2, Download, AlertCircle, ArrowRight } from 'lucide-react';
 
 export default function AnalysisPage() {
   const params = useParams();
