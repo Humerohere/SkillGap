@@ -35,7 +35,7 @@ This project demonstrates full‑stack development, backend API design, and fron
 - FastAPI 
 
 **Database:**  
-- PostgreSQL / MySQL / MongoDB  
+- MySQL / MongoDB  
 
 **Overview:**  
 ![App Preview](frontend/public/demo.gif)  
